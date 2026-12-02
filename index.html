@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>{{YOUR_NAME}} — AI + Software Engineer</title>
+    <meta name="description" content="I build production AI systems and the apps around them." />
+    <meta property="og:title" content="{{YOUR_NAME}} — AI + Software Engineer" />
+    <meta property="og:description" content="Production AI systems, Flutter apps, and fast web." />
+    <meta property="og:image" content="/og.png" />
+    <meta name="theme-color" content="#070414" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap"
+      rel="stylesheet"
+    />
+    <!-- Apply saved theme before paint to avoid a flash -->
+    <script>
+      try {
+        var t = localStorage.getItem("theme");
+        if (!t) t = "dark"; // neon theme is designed dark-first; visitors can still toggle
+        document.documentElement.setAttribute("data-theme", t);
+      } catch (e) {}
+    </script>
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Atta-ul-Hadi",
+        "jobTitle": "AI + Software Engineer",
+        "url": "https://{{YOUR_DOMAIN}}",
+        "sameAs": ["{{GITHUB}}", "{{LINKEDIN}}"]
+      }
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
